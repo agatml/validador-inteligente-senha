@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.Fraca {
+    background-color: #ffe5e5;
+    color: #d00000;
+}
+
+.Média {
+    background-color: #fff4cc;
+    color: #b8860b;
+}
+
+.Forte {
+    background-color: #e6ffed;
+    color: #007f3f;
+}
+
+ul {
+    text-align: left;
+    margin-top: 10px;
+}

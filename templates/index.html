@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Validador de Senha</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Validador de Senha</h1>
+
+    <form method="POST">
+        <input type="password" name="senha" placeholder="Digite sua senha" required>
+        <button type="submit">Verificar</button>
+    </form>
+
+    {% if nivel %}
+        <div class="resultado {{ nivel }}">
+            <h2>Nível: {{ nivel }}</h2>
+
+            {% if nivel != "Forte" %}
+            <ul>
+                {% if not detalhes.tamanho %}
+                <li>Use pelo menos 8 caracteres</li>
+                {% endif %}
+                {% if not detalhes.maiuscula %}
+                <li>Adicione uma letra maiúscula</li>
+                {% endif %}
+                {% if not detalhes.minuscula %}
+                <li>Adicione uma letra minúscula</li>
+                {% endif %}
+                {% if not detalhes.numero %}
+                <li>Inclua pelo menos um número</li>
+                {% endif %}
+                {% if not detalhes.especial %}
+                <li>Inclua um caractere especial</li>
+                {% endif %}
+            </ul>
+            {% endif %}
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
